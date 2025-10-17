@@ -1,0 +1,36 @@
+{
+  "name": "@codex/web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --project tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@codex/contracts": "file:../../packages/contracts",
+    "@codex/ui": "file:../../packages/ui",
+    "@tanstack/react-query": "^5.48.0",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.1.1",
+    "framer-motion": "^11.0.17",
+    "lucide-react": "^0.446.0",
+    "next": "^14.2.8",
+    "next-themes": "^0.2.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "sonner": "^1.5.0",
+    "tailwind-merge": "^2.4.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "eslint-config-next": "^14.2.8",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-jsdoc": "^48.2.7",
+    "postcss": "^8.4.41",
+    "tailwindcss": "^3.4.9",
+    "typescript": "^5.6.2"
+  }
+}

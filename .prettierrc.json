@@ -1,0 +1,15 @@
+{
+  "semi": true,
+  "singleQuote": false,
+  "printWidth": 100,
+  "tabWidth": 2,
+  "trailingComma": "all",
+  "importOrder": [
+    "^(react|next|next/.*)$",
+    "<THIRD_PARTY_MODULES>",
+    "^@codex/(.*)$",
+    "^[./]"
+  ],
+  "importOrderSeparation": true,
+  "importOrderSortSpecifiers": true
+}

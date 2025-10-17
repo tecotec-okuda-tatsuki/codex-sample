@@ -1,0 +1,31 @@
+# Node.js dependencies and logs
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build and compiled output
+.next/
+dist/
+build/
+out/
+coverage/
+*.tsbuildinfo
+
+# Tool caches and deploy artifacts
+.turbo/
+.vercel/
+.eslintcache
+
+# Environment configuration (sample files are tracked separately)
+.env
+.env.local
+.env.*
+!.env.example
+
+# Editor and OS metadata
+.DS_Store
+.idea/
+.vscode/
+*.swp
